@@ -1,0 +1,72 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 98%;
+    --foreground: 231 70% 30%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 231 70% 15%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 231 70% 15%;
+
+    --primary: 24 100% 50%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 138 85% 28%;
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 210 20% 94%;
+    --muted-foreground: 215 16% 42%;
+
+    --accent: 51 100% 50%;
+    --accent-foreground: 231 70% 15%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 214 30% 88%;
+    --input: 214 30% 88%;
+    --ring: 24 100% 50%;
+
+    --radius: 0.5rem;
+
+    --brand-blue: 231 70% 30%;
+    --brand-blue-foreground: 0 0% 100%;
+    --brand-saffron: 24 100% 50%;
+    --brand-green: 138 85% 28%;
+    --brand-golden: 51 100% 50%;
+
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 231 70% 30%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 24 100% 50%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-body antialiased;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-heading;
+  }
+}
+
+@layer utilities {
+  .text-gradient-saffron {
+    @apply bg-gradient-to-r from-brand-saffron to-brand-golden bg-clip-text text-transparent;
+  }
+}
